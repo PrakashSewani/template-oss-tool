@@ -13,5 +13,5 @@ The human is ending feature-first development and starting hardening. Focus: $AR
    - **docs**: polish pass and command verification.
 3. For each issue that shipped, `node .claude/hooks/set-stage.mjs <n> hardening`.
 4. Report one short block: tests added, coverage, findings by severity (issue numbers), doc drift fixed, remaining blockers.
-   Then tell the human: "Fix the blocking findings with `/build <n>` (switch back to `build` only for fixes), and when you are satisfied
+   Then tell the human: "Fix the blocking findings with `/build <n>` (stay in `harden`), and when you are satisfied
    run `/release` (gate G4)."
