@@ -18,7 +18,7 @@ _TODO: what this product deliberately will not do. Plans that contradict this ar
 _TODO: one or two measurable signals and the time frame._
 
 ## How people get it
-_TODO: registry, release binaries, container, app store, hosted service. This decides the stack (see `.claude/skills/bootstrap/references/stack-notes.md`)._
+_TODO: registry, release binaries, container, app store, hosted service. This decides the stack (see `.claude/skills/project-setup/references/stack-notes.md`)._
 
 ## Companion website
 _TODO: link to the website repo once it exists ({{LINKED_REPO}})._

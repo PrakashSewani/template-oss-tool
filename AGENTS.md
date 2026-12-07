@@ -102,11 +102,11 @@ not before. `/bootstrap` runs the process:
 1. Settle identity first (name, vision, licence). No stack question is asked before `docs/product.md` exists.
 2. The **architect** asks only the questions that change the design (what it does, how users get it, where it runs, data/auth,
    deployment target, offline/realtime, fixed constraints) and writes the answers into `docs/product.md`.
-3. It reads `.claude/skills/bootstrap/references/stack-notes.md` (shapes only) and chooses the smallest stack that fits.
+3. It reads `.claude/skills/project-setup/references/stack-notes.md` (shapes only) and chooses the smallest stack that fits.
    **Distribution decides the language more than taste does.**
 4. It resolves current versions **live** (`npm view`, `cargo search`, `go list -m`, `uv add`), never from memory.
 5. It presents stack, versions, why, what was rejected and the cost/risk, then **waits for the human's confirmation**.
-6. It records the decision as an ADR, fills `docs/architecture.md`, `.claude/checks.json` and the `release` skill, then scaffolds.
+6. It records the decision as an ADR, fills `docs/architecture.md`, `.claude/checks.json` and the `release-procedure` skill, then scaffolds.
 
 Changing the stack later is a decision, not a refactor: write the new ADR first.
 

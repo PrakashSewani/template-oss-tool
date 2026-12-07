@@ -1,5 +1,5 @@
 ---
-name: bootstrap
+name: project-setup
 description: Day-zero setup of a repo created from this template: identity, licence, GitHub plumbing, stack or scaffold. Use from /bootstrap, or when .claude/.bootstrapped is missing, docs/product.md still holds prompts, or `{{NAME}}`-style placeholders remain.
 ---
 
@@ -43,7 +43,7 @@ Delegate to the **architect** agent with the answers from Step 1. It follows the
    Do **not** add tests, lint or formatters yet (`build` phase); they arrive in `harden`.
 6. **Record**: ADR `0002-stack.md` (accepted, with resolved versions and date), `docs/architecture.md`, and `.claude/checks.json`
    -> `build.compile` and `build.typecheck` (only commands that were actually run; leave `harden.*` for the qa agent), plus a first
-   draft of the `release` skill's procedure.
+   draft of the `release-procedure` skill's procedure.
 7. **Verify**: run `node .claude/hooks/run-checks.mjs` and the simplest command yourself and report the observed result.
    Add a minimal CI workflow that runs `node .claude/hooks/run-checks.mjs` (resolve action versions live).
 
